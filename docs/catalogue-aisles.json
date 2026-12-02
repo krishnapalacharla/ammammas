@@ -1,0 +1,212 @@
+{
+  "categories": [
+    {
+      "slug": "batters",
+      "label": "Idli & Dosa Batter",
+      "icon": "category-batters.svg"
+    },
+    {
+      "slug": "flatbreads",
+      "label": "Chapatis & Parotas",
+      "icon": "category-flatbreads.svg"
+    },
+    {
+      "slug": "pickles",
+      "label": "Pickles",
+      "icon": "category-pickles.svg"
+    },
+    {
+      "slug": "podis",
+      "label": "Podis",
+      "icon": "category-podis.svg"
+    },
+    {
+      "slug": "blended-masalas",
+      "label": "Blended Masalas",
+      "icon": "mortar.svg"
+    },
+    {
+      "slug": "everyday-spices",
+      "label": "Everyday Spice Powders",
+      "icon": "category-everyday-spices.svg"
+    },
+    {
+      "slug": "snacks",
+      "label": "Savoury Snacks",
+      "icon": "category-snacks.svg"
+    },
+    {
+      "slug": "chutneys",
+      "label": "Chutneys",
+      "icon": "coconut.svg"
+    },
+    {
+      "slug": "ghee",
+      "label": "Ghee",
+      "icon": "category-ghee.svg"
+    },
+    {
+      "slug": "papads",
+      "label": "Papads & Sun-dried Sides",
+      "icon": "category-papads.svg"
+    },
+    {
+      "slug": "fryums",
+      "label": "Fryums",
+      "icon": "category-fryum-factory.svg"
+    },
+    {
+      "slug": "traditional-treats",
+      "label": "Traditional Sweets & Treats",
+      "icon": "category-retro.svg"
+    }
+  ],
+  "aliases": {
+    "spices": [
+      "podis",
+      "blended-masalas",
+      "everyday-spices"
+    ],
+    "ready-to-cook": [
+      "batters",
+      "flatbreads",
+      "chutneys"
+    ],
+    "fryum-factory": [
+      "papads",
+      "fryums"
+    ],
+    "retro": [
+      "traditional-treats"
+    ]
+  },
+  "campaigns": [
+    {
+      "handle": "idli-dosa-batter-1kg",
+      "title": "Breakfast?\nAlready sorted.",
+      "label": "BATTER DAYS AHEAD",
+      "theme": 0,
+      "reference_price": 150
+    },
+    {
+      "handle": "whole-wheat-chapati-pack-of-10",
+      "title": "Rolling pin?\nOn leave.",
+      "label": "DINNER, SIMPLIFIED",
+      "theme": 1,
+      "reference_price": null
+    },
+    {
+      "handle": "plain-parota-pack-of-5",
+      "title": "Layers of love.\nZero kneading.",
+      "label": "PAROTA PLANS",
+      "theme": 2,
+      "reference_price": null
+    },
+    {
+      "handle": "methi-chapati-pack-of-10",
+      "title": "Greens.\nNo negotiations.",
+      "label": "METHI MOMENTS",
+      "theme": 3,
+      "reference_price": null
+    },
+    {
+      "handle": "ragi-chapati-pack-of-10",
+      "title": "A little ragi.\nA lot less effort.",
+      "label": "THE EVERYDAY ROTI",
+      "theme": 4,
+      "reference_price": null
+    },
+    {
+      "handle": "moringa-chapati-pack-of-5",
+      "title": "Granny said\n“eat your greens”.",
+      "label": "MORINGA TO THE RESCUE",
+      "theme": 5,
+      "reference_price": null
+    },
+    {
+      "handle": "ammammas-dosa-idly-batter-0-5-kg",
+      "title": "Small pack.\nBig breakfast plans.",
+      "label": "JUST THE TWO OF US",
+      "theme": 0,
+      "reference_price": null
+    },
+    {
+      "handle": "plain-poori-pack-of-15",
+      "title": "Sunday called.\nIt wants pooris.",
+      "label": "PUFF UP YOUR PLANS",
+      "theme": 1,
+      "reference_price": null
+    },
+    {
+      "handle": "ammammas-kandipodi",
+      "title": "Rice was feeling\na little lonely.",
+      "label": "KANDI PODI",
+      "theme": 2,
+      "reference_price": 150
+    },
+    {
+      "handle": "ammammas-curry-leaf-podi",
+      "title": "Curry leaves.\nNo picking them out.",
+      "label": "PODI, PLEASE",
+      "theme": 3,
+      "reference_price": 150
+    },
+    {
+      "handle": "ammammas-velluli-karam",
+      "title": "Tiny spoon.\nBig personality.",
+      "label": "GARLIC LOVERS, ASSEMBLE",
+      "theme": 4,
+      "reference_price": 150
+    },
+    {
+      "handle": "ammammas-flax-seed-podi",
+      "title": "A little sprinkle.\nA clever little habit.",
+      "label": "FLAX SEED PODI",
+      "theme": 5,
+      "reference_price": 150
+    },
+    {
+      "handle": "ammammas-moringa-leaf-podi",
+      "title": "Greens found\na new way in.",
+      "label": "MORINGA LEAF PODI",
+      "theme": 0,
+      "reference_price": 150
+    },
+    {
+      "handle": "mango-pickle-300g",
+      "title": "One more spoon.\nYou know you want to.",
+      "label": "MANGO PICKLE",
+      "theme": 1,
+      "reference_price": null
+    },
+    {
+      "handle": "lemon-pickle-300g",
+      "title": "Tangy enough\nto wake up lunch.",
+      "label": "LEMON PICKLE",
+      "theme": 2,
+      "reference_price": null
+    },
+    {
+      "handle": "sambhar-masala",
+      "title": "The kitchen smells\nlike someone cares.",
+      "label": "SAMBAR PLANS",
+      "theme": 3,
+      "reference_price": null
+    },
+    {
+      "handle": "chilli-powder",
+      "title": "A little heat.\nA lot of character.",
+      "label": "EVERYDAY SPICES",
+      "theme": 4,
+      "reference_price": null
+    },
+    {
+      "handle": "ammammas-ring-fryums",
+      "title": "Lunch needs\na little crunch.",
+      "label": "MAKE SOME NOISE",
+      "theme": 5,
+      "reference_price": null
+    }
+  ],
+  "reference_price_note": "150 crossed-out reference for 99-priced products was requested as a design treatment; merchant MRP not independently verified."
+}

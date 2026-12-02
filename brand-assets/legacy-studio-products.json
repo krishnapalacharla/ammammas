@@ -1,0 +1,542 @@
+{
+  "idli-dosa-batter-1kg": {
+    "asset": "studio-legacy-idli-dosa-batter-1kg.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Idli Dosa Batter (1kg)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "whole-wheat-chapati-pack-of-10": {
+    "asset": "studio-legacy-whole-wheat-chapati-pack-of-10.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Whole Wheat Chapati (Pack of 10)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "plain-parota-pack-of-5": {
+    "asset": "studio-legacy-plain-parota-pack-of-5.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Parota (Pack of 5)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-curry-leaf-podi": {
+    "asset": "studio-legacy-ammammas-curry-leaf-podi.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Curry Leaf Podi",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "methi-chapati-pack-of-10": {
+    "asset": "studio-legacy-methi-chapati-pack-of-10.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Methi Chapati (Pack of 10)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "moringa-chapati-pack-of-5": {
+    "asset": "studio-legacy-moringa-chapati-pack-of-5.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Moringa Chapati (Pack of 10)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ragi-chapati-pack-of-10": {
+    "asset": "studio-legacy-ragi-chapati-pack-of-10.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ragi Chapati (Pack of 10)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "plain-poori-pack-of-15": {
+    "asset": "studio-legacy-plain-poori-pack-of-15.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Poori (Pack of 10)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-dosa-idly-batter-0-5-kg": {
+    "asset": "studio-legacy-ammammas-dosa-idly-batter-0-5-kg.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ammamma's Dosa-Idly Batter 0.5 KG",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-kandipodi": {
+    "asset": "studio-legacy-ammammas-kandipodi.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Kandi Podi",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-nalla-karam": {
+    "asset": "studio-legacy-ammammas-nalla-karam.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Nalla Karam",
+    "pack": "250 g",
+    "scale": 1,
+    "options": [
+      "250g"
+    ]
+  },
+  "ammammas-velluli-karam": {
+    "asset": "studio-legacy-ammammas-velluli-karam.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Velluli Karam",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-flax-seed-podi": {
+    "asset": "studio-legacy-ammammas-flax-seed-podi.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Flax Seed Podi",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-moringa-leaf-podi": {
+    "asset": "studio-legacy-ammammas-moringa-leaf-podi.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Moringa Leaf Podi",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ajwain-papad": {
+    "asset": "studio-legacy-ajwain-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ajwain Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-coconut-chana-chutney": {
+    "asset": "studio-legacy-ammammas-coconut-chana-chutney.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ammamma's Coconut Chana Chutney",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-crispy-triangle-frym": {
+    "asset": "studio-legacy-ammammas-crispy-triangle-frym.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Crispy Triangle Fryums",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-curd-chillies-papad": {
+    "asset": "studio-legacy-ammammas-curd-chillies-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Curd Chillies",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-dalmoth": {
+    "asset": "studio-legacy-ammammas-dalmoth.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ammamma's Dalmoth",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-gavvalu": {
+    "asset": "studio-legacy-ammammas-gavvalu.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ammamma's Gavvalu",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-ginger-chutney": {
+    "asset": "studio-legacy-ammammas-ginger-chutney.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ammamma's Ginger Chutney",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-peanut-chutney": {
+    "asset": "studio-legacy-ammammas-peanut-chutney.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ammamma's Peanut Chutney",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-ring-fryums": {
+    "asset": "studio-legacy-ammammas-ring-fryums.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ring Fryums",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-tomato-chutney": {
+    "asset": "studio-legacy-ammammas-tomato-chutney.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ammamma's Tomato Chutney",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ammammas-tube-fryums": {
+    "asset": "studio-legacy-ammammas-tube-fryums.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Tube Fryums",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "bellam-zedilu-250g": {
+    "asset": "studio-legacy-bellam-zedilu-250g.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Bellam Zedilu - 250g",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "boondi": {
+    "asset": "studio-legacy-boondi.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Boondi",
+    "pack": "",
+    "scale": 1,
+    "options": [
+      "140g",
+      "500g"
+    ]
+  },
+  "buffalo-ghee-200ml": {
+    "asset": "studio-legacy-buffalo-ghee-200ml.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Buffalo Ghee 200ml",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "buffalo-ghee": {
+    "asset": "studio-legacy-buffalo-ghee.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Buffalo Ghee 500ml",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "chakodi": {
+    "asset": "studio-legacy-chakodi.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Chekodi",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "chekkalu": {
+    "asset": "studio-legacy-chekkalu.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Chekkalu",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "chilli-powder": {
+    "asset": "studio-legacy-chilli-powder.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Chilli Powder",
+    "pack": "",
+    "scale": 1,
+    "options": [
+      "120g",
+      "170g",
+      "500g"
+    ]
+  },
+  "cow-ghee-500ml": {
+    "asset": "studio-legacy-cow-ghee-500ml.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Cow Ghee",
+    "pack": "500 ml",
+    "scale": 1,
+    "options": [
+      "500ml"
+    ]
+  },
+  "cow-ghee": {
+    "asset": "studio-legacy-cow-ghee.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Cow Ghee",
+    "pack": "250 ml",
+    "scale": 1,
+    "options": [
+      "250ml"
+    ]
+  },
+  "dhaniya-powder": {
+    "asset": "studio-legacy-dhaniya-powder.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Coriander Powder",
+    "pack": "250 g",
+    "scale": 1,
+    "options": [
+      "250g"
+    ]
+  },
+  "garam-masala": {
+    "asset": "studio-legacy-garam-masala.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Garam Masala",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "jantikalu": {
+    "asset": "studio-legacy-jantikalu.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Janthikalu",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "jeera-powder": {
+    "asset": "studio-legacy-jeera-powder.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Jeera Powder",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "masala-papad": {
+    "asset": "studio-legacy-masala-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Masala Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "masala-sago-papad": {
+    "asset": "studio-legacy-masala-sago-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Masala Sago Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "moong-papad": {
+    "asset": "studio-legacy-moong-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Moong Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "murukulu": {
+    "asset": "studio-legacy-murukulu.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Kara Kara Murukulu",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "orange-candy": {
+    "asset": "studio-legacy-orange-candy.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Orange Candy - 200g",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "palli-chikki": {
+    "asset": "studio-legacy-palli-chikki.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Palli Chikki - 150g",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "palli-laddu-jumbo": {
+    "asset": "studio-legacy-palli-laddu-jumbo.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Palli Laddu (Jumbo) - 250g",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "palli-laddu": {
+    "asset": "studio-legacy-palli-laddu.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Palli Laddu - 150g",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "plain-papad-big": {
+    "asset": "studio-legacy-plain-papad-big.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Plain Papad (Big)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "plain-papad": {
+    "asset": "studio-legacy-plain-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Plain Papad (Small)",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "plain-sago-papad": {
+    "asset": "studio-legacy-plain-sago-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Plain Sago Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "red-chilli-sago-papad": {
+    "asset": "studio-legacy-red-chilli-sago-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Red Chilli Sago Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "ribbon-pakoda": {
+    "asset": "studio-legacy-ribbon-pakoda.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Ribbon Pakodi",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "sambhar-masala": {
+    "asset": "studio-legacy-sambhar-masala.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Sambhar Masala",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "special-triple-seed-laddu": {
+    "asset": "studio-legacy-special-triple-seed-laddu.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "flaxseed +pumpkin +sesame Triple Seed Laddu",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "spring-papad": {
+    "asset": "studio-legacy-spring-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Spring Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "till-laddu": {
+    "asset": "studio-legacy-till-laddu.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Till Laddu - 150g",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "tilli-chikki": {
+    "asset": "studio-legacy-tilli-chikki.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Till Chikki - 150g",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  },
+  "turmeric-powder": {
+    "asset": "studio-legacy-turmeric-powder.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Turmeric Powder",
+    "pack": "",
+    "scale": 1,
+    "options": [
+      "100g",
+      "200g"
+    ]
+  },
+  "wheels-papad": {
+    "asset": "studio-legacy-wheels-papad.jpg",
+    "packaging": "original",
+    "lighting": "generated studio",
+    "title": "Wheels Papad",
+    "pack": "",
+    "scale": 1,
+    "options": []
+  }
+}

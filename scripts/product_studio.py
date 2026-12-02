@@ -3,6 +3,9 @@ from pathlib import Path
 import json,re
 R=Path(__file__).resolve().parents[1]
 STUDIO=json.loads((R/'brand-assets/studio-products.json').read_text(encoding='utf-8'))
+legacy_file=R/'brand-assets/legacy-studio-products.json'
+if legacy_file.exists():
+    STUDIO['products'].update(json.loads(legacy_file.read_text(encoding='utf-8')))
 def apply_studio_catalog(products,pages):
     for p in products:
         shot=STUDIO['products'].get(p['handle'])
@@ -21,6 +24,6 @@ def liquid_studio_cases():
     parts=["{% assign studio_asset = '' %}{% assign studio_title = product.title %}{% assign studio_pack = '' %}{% assign studio_scale = 1 %}{% case product.handle %}"]
     for handle,shot in STUDIO['products'].items():
         if not (R/'theme/assets'/shot['asset']).is_file():continue
-        parts.append("{% when '"+handle+"' %}{% assign studio_asset = '"+shot['asset']+"' %}{% assign studio_title = '"+shot['title']+"' %}{% assign studio_pack = '"+shot['pack']+"' %}{% assign studio_scale = "+str(shot['scale'])+" %}")
+        parts.append("{% when '"+handle+"' %}{% assign studio_asset = "+json.dumps(shot['asset'])+" %}{% assign studio_title = "+json.dumps(shot['title'])+" %}{% assign studio_pack = "+json.dumps(shot['pack'])+" %}{% assign studio_scale = "+str(shot['scale'])+" %}")
     parts.append('{% endcase %}')
     return ''.join(parts)
