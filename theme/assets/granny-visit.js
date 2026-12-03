@@ -36,7 +36,7 @@ window.initGrannyVisit=function(){
  function release(){if(visible)holdTimer=setTimeout(hide,8000)}
  function show(){
   if(dismissed)return;
-  if(document.hidden||document.querySelector('dialog[open]')||document.querySelector('.search-bar:not([hidden])')){schedule(12000);return}
+  if(document.hidden||document.querySelector('dialog[open]')||document.querySelector('.shop-search-panel:not([hidden])')||document.activeElement?.matches('input,textarea,select,[contenteditable=true]')){schedule(12000);return}
   if(!queue.length)queue=sayings.map((_,i)=>i).sort(()=>Math.random()-.5);
   popup.hidden=false;line.textContent=sayings[queue.pop()];visible=true;
   requestAnimationFrame(()=>requestAnimationFrame(()=>popup.classList.add('is-visible')));
@@ -47,6 +47,7 @@ window.initGrannyVisit=function(){
  close.onclick=()=>{dismissed=true;clearTimeout(timer);clearTimeout(holdTimer);clearTimeout(fadeTimer);popup.classList.remove('is-visible');setTimeout(()=>popup.hidden=true,1100)};
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&visible)close.click()});
  document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(timer);if(visible)hide()}else if(!visible)schedule(5000)});
+ document.addEventListener('focusin',e=>{if(visible&&e.target.matches('input,textarea,select,[contenteditable=true]'))hide()});
  schedule(3000+Math.random()*2000);
 };
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>window.initGrannyVisit());else window.initGrannyVisit();

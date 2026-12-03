@@ -24,3 +24,9 @@ Checked category/product order, category options, ad size, motion and overflow a
 Removed the duplicate automatic footer ads on contact, recipe index and recipe detail pages. Contact has one compact offer beside its details and one after the form. Recipe-index ads occupy complete rows between recipe groups, adapt to the column count on resize, and reflow when filters hide cards. Recipe details have an ingredients-side offer and one before related recipes. These pages show two offers rather than four grouped at the end. Contact hero, form, closing copy and offer spacing use consistent gaps; ad interiors share caption, price, image and control insets.
 
 Verified desktop and 390/320 px layouts, two separated placements, recipe filtering, no horizontal overflow and no runtime errors.
+
+## Banner density and smaller granny aside
+
+Kept long editorial banners at their existing width and approximately 145 px desktop height. Increased headline, price and product scale to occupy the composition; narrow placements adapt through container queries. Granny sayings now use a compact 280 px desktop / 265 px mobile bubble, a small portrait and 12–13 px quote. The bubble passes clicks through to underlying content, keeps its dismiss button interactive, and hides while a form field is being edited. Search also suppresses the popup.
+
+Checked editorial placements at 1440/390/320 px, popup dimensions and click-through styles, form-focus dismissal and browser runtime errors.
