@@ -30,3 +30,11 @@ Verified desktop and 390/320 px layouts, two separated placements, recipe filter
 Kept long editorial banners at their existing width and approximately 145 px desktop height. Increased headline, price and product scale to occupy the composition; narrow placements adapt through container queries. Granny sayings now use a compact 280 px desktop / 265 px mobile bubble, a small portrait and 12–13 px quote. The bubble passes clicks through to underlying content, keeps its dismiss button interactive, and hides while a form field is being edited. Search also suppresses the popup.
 
 Checked editorial placements at 1440/390/320 px, popup dimensions and click-through styles, form-focus dismissal and browser runtime errors.
+
+## Living kitchen artwork
+
+Village chimneys now emit soft filled smoke clouds with blurred, irregular edges, staggered rise, expansion, sideways drift and fading opacity. These are translucent warm-grey plumes, without outlined smoke strokes. Cooking illustrations use the same softer vapour treatment for pans, cups and hot food. Stove flames flicker gently, village foliage sways, the contact telephone rays pulse occasionally, and the mortar pestle moves subtly.
+
+All repeated uses of these seven shared SVGs update together in the native theme and offline preview. Original artwork is preserved in brand-assets/line-art-originals and regenerated through scripts/animate_kitchen_art.py. Reduced motion uses both internal SVG media rules and a static fragment selected by the shared heritage runtime, including preference changes and dynamically loaded sections.
+
+Verified all seven SVGs load, animated screenshots differ over time, reduced-motion screenshots have zero changing pixels, and no browser runtime errors occur.

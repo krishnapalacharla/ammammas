@@ -1,4 +1,14 @@
 'use strict';
+const kitchenMotionPreference=matchMedia('(prefers-reduced-motion: reduce)');
+window.initKitchenMotion=function(root=document){
+ root.querySelectorAll('img[src*=".svg"]').forEach(img=>{
+  const url=new URL(img.getAttribute('src'),document.baseURI);
+  if(!/\/(village-street|recipe-cooking|kitchen-table|contact-kitchen|pantry-pot|category-ready-to-cook|mortar)\.svg$/.test(url.pathname))return;
+  const hash=kitchenMotionPreference.matches?'#kitchen-still':'';
+  if(url.hash!==hash){url.hash=hash;img.src=url.href}
+ });
+};
+kitchenMotionPreference.addEventListener('change',()=>window.initKitchenMotion());
 window.initRecipePages=function(root=document){
  root.querySelectorAll('.recipe-index').forEach(index=>{
   if(index.dataset.filtersReady)return;index.dataset.filtersReady='true';
@@ -10,6 +20,7 @@ window.initRecipePages=function(root=document){
  root.querySelectorAll('[data-print-recipe]').forEach(button=>{if(button.dataset.printReady)return;button.dataset.printReady='true';button.addEventListener('click',()=>window.print())});
 };
 window.initHeritage=function(root=document){
+ window.initKitchenMotion(root);
  window.initRecipePages(root);
  window.initGrannyVisit?.();
  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
