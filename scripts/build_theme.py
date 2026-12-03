@@ -64,3 +64,5 @@ runpy.run_path(str(ROOT/"scripts/build_storefront.py"))
 runpy.run_path(str(ROOT/"scripts/build_campaign_layout.py"))
 
 runpy.run_path(str(ROOT/"scripts/build_browsing_refinements.py"))
+
+runpy.run_path(str(ROOT/"scripts/build_pickle_labels.py"))

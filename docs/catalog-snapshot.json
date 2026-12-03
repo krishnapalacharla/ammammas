@@ -21,22 +21,25 @@
   },
   {
     "handle": "ammammas-amla-pickle",
-    "title": "Amla Pickle",
+    "title": "Amla Pickle 300 g",
     "description": "Ammamma’s Amla Pickle is a traditional homemade gooseberry pickle made with fresh amla, aromatic spices, and cold-pressed oil. Tangy, spicy, and full of authentic Andhra-style flavour, it pairs perfectly with hot rice, roti, dosa, or curd rice.Every jar brings you the nostalgic taste of Ammamma’s kitchen.",
     "price": "149.0",
     "available": true,
     "images": [
-      "/assets/ref-40e0c8a2a697.jpg",
-      "/assets/ref-e3ad5b62c4fd.jpg",
-      "/assets/ref-2f871584e6d1.jpg",
-      "/assets/ref-5afbbbb0b0ba.png"
+      "/assets/studio-pickle-cutout-ammammas-amla-pickle.png",
+      "/assets/pickle-label-ammammas-amla-pickle.png"
     ],
     "options": [
-      "500g",
-      "1Kg"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/ammammas-amla-pickle"
+    "url": "/products/ammammas-amla-pickle",
+    "captured_images": [
+      "/assets/pickle-label-ammammas-amla-pickle.png"
+    ],
+    "studio_title": "Amla Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-coconut-chana-chutney",
@@ -256,23 +259,25 @@
   },
   {
     "handle": "ammammas-ginger-pickle",
-    "title": "Ginger Pickle",
+    "title": "Ginger Pickle 300 g",
     "description": "Ammamma’s Ginger Pickle is a traditional Andhra-style delicacy prepared with freshly chopped ginger, handpicked spices. The natural warmth of ginger blends beautifully with tangy and spicy notes, creating a bold, mouth-watering flavour.",
     "price": "149.0",
     "available": true,
     "images": [
-      "/assets/ref-5a2783922a32.jpg",
-      "/assets/ref-a8fac01ef4ea.jpg",
-      "/assets/ref-b51d47dd64e8.jpg",
-      "/assets/ref-ae6d23d274ab.png",
-      "/assets/ref-b032f5b8303b.jpg"
+      "/assets/studio-pickle-cutout-ammammas-ginger-pickle.png",
+      "/assets/pickle-label-ammammas-ginger-pickle.png"
     ],
     "options": [
-      "500g",
-      "1 Kg"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/ammammas-ginger-pickle"
+    "url": "/products/ammammas-ginger-pickle",
+    "captured_images": [
+      "/assets/pickle-label-ammammas-ginger-pickle.png"
+    ],
+    "studio_title": "Ginger Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-kandipodi",
@@ -392,21 +397,25 @@
   },
   {
     "handle": "ammammas-red-chilli-gongura",
-    "title": "Red Chilli Gongura",
+    "title": "Red Chilli Gongura Pickle 300 g",
     "description": "Ammamma’s Red Chilli Gongura is a bold and authentic Andhra-style pickle made from fresh gongura blended with premium red chillies and traditional spices. Known for its distinct tangy taste and fiery spice, this pickle delivers the perfect balance of sourness and heat in every bite. It brings the true taste of Ammamma’s kitchen to your table.",
     "price": "149.0",
     "available": true,
     "images": [
-      "/assets/ref-b3f63412ade8.jpg",
-      "/assets/ref-2d8123669784.jpg",
-      "/assets/ref-0d3853e0be3f.jpg",
-      "/assets/ref-b480dc799f6a.png"
+      "/assets/studio-pickle-cutout-ammammas-red-chilli-gongura.png",
+      "/assets/pickle-label-ammammas-red-chilli-gongura.png"
     ],
     "options": [
-      "1 Kg"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/ammammas-red-chilli-gongura"
+    "url": "/products/ammammas-red-chilli-gongura",
+    "captured_images": [
+      "/assets/pickle-label-ammammas-red-chilli-gongura.png"
+    ],
+    "studio_title": "Red Chilli Gongura Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-ring-fryums",
@@ -501,23 +510,6 @@
     "studio_title": "Velluli Karam",
     "studio_pack": "",
     "studio_scale": 1
-  },
-  {
-    "handle": "bellam-avakay",
-    "title": "Bellam Avakay",
-    "description": "Ammamma’s Bellam Avakay is a deliciously unique twist on the classic mango pickle, combining juicy raw mango pieces, traditional spices, and the natural sweetness of jaggery for a rich sweet-and-spicy flavor. Crafted in small batches using authentic homemade methods, it delivers a perfect harmony of tanginess, heat, and sweetness in every bite. The mango pieces remain firm and flavorful, making it a wonderful accompaniment to rice, rotis, curd rice, or snacks. Free from unnecessary additives, Ammamma’s Bellam Avakay brings a comforting homemade taste with a delightful balance of flavors.",
-    "price": "149.0",
-    "available": false,
-    "images": [
-      "/assets/ref-b628da9c0c74.jpg"
-    ],
-    "options": [
-      "300g",
-      "500g",
-      "1 Kg"
-    ],
-    "category": "pickles",
-    "url": "/products/bellam-avakay"
   },
   {
     "handle": "bellam-zedilu-250g",
@@ -619,22 +611,20 @@
     "price": "149.0",
     "available": true,
     "images": [
-      "/assets/studio-cauliflower.jpg",
-      "/assets/ref-ebd1bc8b5c9e.png"
+      "/assets/studio-pickle-cutout-cauliflower-pickle.png",
+      "/assets/pickle-label-cauliflower-pickle.png"
     ],
     "options": [
-      "300g",
-      "500g",
-      "1kg"
+      "300g"
     ],
     "category": "pickles",
     "url": "/products/cauliflower-pickle",
     "captured_images": [
-      "/assets/ref-ebd1bc8b5c9e.png"
+      "/assets/pickle-label-cauliflower-pickle.png"
     ],
     "studio_title": "Cauliflower Pickle",
     "studio_pack": "300 g",
-    "studio_scale": 0.99
+    "studio_scale": 1
   },
   {
     "handle": "chakodi",
@@ -800,23 +790,25 @@
   },
   {
     "handle": "gongura-pickle-300g",
-    "title": "Gongura Pickle",
+    "title": "Gongura Pickle 300 g",
     "description": "Gongura Pickle is one of the most loved traditional Andhra pickles, known for its rich tangy taste and bold flavour. Prepared using fresh gongura leaves, this pickle is slow-cooked with authentic spices using traditional homestyle methods. Every spoonful delivers the perfect balance of sourness and spice, making it a comforting addition to everyday meals. It pairs wonderfully with hot rice, ghee, dosa, curd rice, and dal rice. Carefully prepared in small batches, this pickle brings the authentic taste of Andhra kitchens to your dining table.",
     "price": "199.0",
     "available": true,
     "images": [
-      "/assets/ref-f30afc9d17ec.jpg",
-      "/assets/ref-ad16e4550a5b.jpg",
-      "/assets/ref-6fc85dcb8358.png",
-      "/assets/ref-068101732688.png"
+      "/assets/studio-pickle-cutout-gongura-pickle-300g.png",
+      "/assets/pickle-label-gongura-pickle-300g.png"
     ],
     "options": [
-      "300g",
-      "500g",
-      "1Kg"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/gongura-pickle-300g"
+    "url": "/products/gongura-pickle-300g",
+    "captured_images": [
+      "/assets/pickle-label-gongura-pickle-300g.png"
+    ],
+    "studio_title": "Gongura Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "idli-dosa-batter-1kg",
@@ -894,68 +886,47 @@
   },
   {
     "handle": "lemon-pickle-300g",
-    "title": "Lemon Pickle 250 g",
+    "title": "Lemon Pickle 300 g",
     "description": "",
     "price": "199",
     "available": true,
     "images": [
-      "/assets/studio-lemon.jpg",
-      "/assets/ref-91a479c8f264.jpg"
+      "/assets/studio-pickle-cutout-lemon-pickle-300g.png",
+      "/assets/pickle-label-lemon-pickle-300g.png"
     ],
     "options": [
-      "250g"
+      "300g"
     ],
     "category": "pickles",
     "url": "/products/lemon-pickle-300g",
     "captured_images": [
-      "/assets/ref-91a479c8f264.jpg"
+      "/assets/pickle-label-lemon-pickle-300g.png"
     ],
     "studio_title": "Lemon Pickle",
-    "studio_pack": "250 g",
-    "studio_scale": 0.99
-  },
-  {
-    "handle": "maagai",
-    "title": "Maagai",
-    "description": "Ammamma’s Maagai is a timeless Andhra-style mango pickle, made from carefully selected raw mango pieces and blended with traditional spices to create a bold, tangy, and richly flavorful experience. Prepared in small batches using homemade methods, it delivers the perfect balance of spice, sourness, and authentic aroma in every bite. The firm mango pieces absorb the masala beautifully, making it a delicious companion to hot rice, curd rice, rotis, or everyday meals. Free from unnecessary additives, Ammamma’s Maagai brings the true taste of homemade tradition to your table.",
-    "price": "236.0",
-    "available": true,
-    "images": [
-      "/assets/ref-d60c01ea0cdd.jpg"
-    ],
-    "options": [
-      "300g",
-      "500g",
-      "1 Kg"
-    ],
-    "category": "pickles",
-    "url": "/products/maagai"
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "mango-pickle-300g",
-    "title": "Mango Pickle 250 g",
+    "title": "Mango Pickle 300 g",
     "description": "Ammammas Mango Pickle is made from carefully selected raw mangoes blended with traditional spices and aromatic oil to deliver a bold, tangy, and spicy flavor. Prepared using our authentic homestyle process, each batch captures the rich taste of classic Indian pickles.",
     "price": "159.0",
     "available": true,
     "images": [
-      "/assets/studio-mango.jpg",
-      "/assets/ref-a23e1606b781.jpg",
-      "/assets/ref-e031b4820b79.jpg"
+      "/assets/studio-pickle-cutout-mango-pickle-300g.png",
+      "/assets/pickle-label-mango-pickle-300g.png"
     ],
     "options": [
-      "250g",
-      "500g",
-      "1kg"
+      "300g"
     ],
     "category": "pickles",
     "url": "/products/mango-pickle-300g",
     "captured_images": [
-      "/assets/ref-a23e1606b781.jpg",
-      "/assets/ref-e031b4820b79.jpg"
+      "/assets/pickle-label-mango-pickle-300g.png"
     ],
     "studio_title": "Mango Pickle",
-    "studio_pack": "250 g",
-    "studio_scale": 0.99
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "masala-papad",
@@ -1025,21 +996,25 @@
   },
   {
     "handle": "mixed-vegetable-pickle-300g",
-    "title": "Mixed Vegetable Pickle",
+    "title": "Mixed Vegetables Pickle 300 g",
     "description": "vegetables like carrot, mango, lime, and chillies infused with traditional spices and aromatic oil. This mixed veg pickle offers a perfect balance of spicy, tangy, and crunchy flavors, making every meal more delicious. A classic companion for rice, chapati, paratha, and curd rice.",
     "price": "149.0",
     "available": true,
     "images": [
-      "/assets/ref-4fefd02a9732.jpg",
-      "/assets/ref-d55945c6af5d.jpg",
-      "/assets/ref-03cbfd89338c.jpg",
-      "/assets/ref-347dcd6f4c66.png"
+      "/assets/studio-pickle-cutout-mixed-vegetable-pickle-300g.png",
+      "/assets/pickle-label-mixed-vegetable-pickle-300g.png"
     ],
     "options": [
-      "1Kg"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/mixed-vegetable-pickle-300g"
+    "url": "/products/mixed-vegetable-pickle-300g",
+    "captured_images": [
+      "/assets/pickle-label-mixed-vegetable-pickle-300g.png"
+    ],
+    "studio_title": "Mixed Vegetables Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "moong-papad",
@@ -1329,20 +1304,25 @@
   },
   {
     "handle": "red-chilli-pickle",
-    "title": "Red Chilli Pickle",
+    "title": "Red Chilli Pickle 300 g",
     "description": "Ammamma’s Red Chilli Pickle is a fiery and flavourful delight made with fresh red chillies, blended with traditional spices and prepared in authentic homemade style. Bursting with bold heat and rich aroma, this pickle adds the perfect spicy kick to rice, roti, and curd rice. Carefully prepared and hygienically packed to bring you the true taste of traditional Andhra-style pickle in every spoon.",
     "price": "149.0",
     "available": true,
     "images": [
-      "/assets/ref-f5a881d48c43.png",
-      "/assets/ref-71cad15f3049.png",
-      "/assets/ref-73ad503cc52e.png"
+      "/assets/studio-pickle-cutout-red-chilli-pickle.png",
+      "/assets/pickle-label-red-chilli-pickle.png"
     ],
     "options": [
-      "1KG"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/red-chilli-pickle"
+    "url": "/products/red-chilli-pickle",
+    "captured_images": [
+      "/assets/pickle-label-red-chilli-pickle.png"
+    ],
+    "studio_title": "Red Chilli Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "red-chilli-sago-papad",
@@ -1448,23 +1428,25 @@
   },
   {
     "handle": "tamarind-pickle-300g-copy",
-    "title": "Tamarind Pickle",
+    "title": "Tamarind Pickle 300 g",
     "description": "A rich and tangy tamarind pickle made from premium tamarind pulp blended with traditional spices and oil. Packed with bold, sour, and mildly spicy flavors, it perfectly complements rice, chapati, dosa, and curd rice. A classic condiment that adds a burst of authentic taste to every meal.",
     "price": "149.0",
     "available": true,
     "images": [
-      "/assets/ref-9bca81ce3e63.jpg",
-      "/assets/ref-c977728f687b.jpg",
-      "/assets/ref-1cbb09f8d44e.jpg",
-      "/assets/ref-b480dc799f6a.png"
+      "/assets/studio-pickle-cutout-tamarind-pickle-300g-copy.png",
+      "/assets/pickle-label-tamarind-pickle-300g-copy.png"
     ],
     "options": [
-      "300g",
-      "500g",
-      "1kg"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/tamarind-pickle-300g-copy"
+    "url": "/products/tamarind-pickle-300g-copy",
+    "captured_images": [
+      "/assets/pickle-label-tamarind-pickle-300g-copy.png"
+    ],
+    "studio_title": "Tamarind Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "till-laddu",
@@ -1508,21 +1490,25 @@
   },
   {
     "handle": "tomato-pickle-300g-copy",
-    "title": "Tomato Pickle",
+    "title": "Tomato Pickle 300 g",
     "description": "A flavorful and tangy tomato pickle made from ripe tomatoes blended with traditional spices and aromatic oil. It delivers a perfect balance of sour, spicy, and savory taste. Pairs beautifully with rice, chapati, dosa, and curd rice for an authentic homemade experience",
     "price": "159.0",
     "available": true,
     "images": [
-      "/assets/ref-445ddc185bdb.jpg",
-      "/assets/ref-598fcf20879d.jpg",
-      "/assets/ref-1f8735766dd3.jpg",
-      "/assets/ref-b480dc799f6a.png"
+      "/assets/studio-pickle-cutout-tomato-pickle-300g-copy.png",
+      "/assets/pickle-label-tomato-pickle-300g-copy.png"
     ],
     "options": [
-      "1Kg"
+      "300g"
     ],
     "category": "pickles",
-    "url": "/products/tomato-pickle-300g-copy"
+    "url": "/products/tomato-pickle-300g-copy",
+    "captured_images": [
+      "/assets/pickle-label-tomato-pickle-300g-copy.png"
+    ],
+    "studio_title": "Tomato Pickle",
+    "studio_pack": "300 g",
+    "studio_scale": 1
   },
   {
     "handle": "turmeric-powder",
@@ -1546,40 +1532,6 @@
     "studio_title": "Turmeric Powder",
     "studio_pack": "",
     "studio_scale": 1
-  },
-  {
-    "handle": "turum-pachadi-hot",
-    "title": "Turum Pachadi Hot",
-    "description": "Ammamma’s Turum pachadi Hot is a fiery and flavorful chutney crafted from fresh turmeric and a robust blend of traditional spices. Prepared using authentic homemade methods in small batches, it offers a bold taste with earthy turmeric notes and a satisfying spicy kick. Its rich texture and vibrant flavor make it a perfect accompaniment to rice, dosas, idlis, or chapatis. Free from unnecessary additives, Ammamma’s Turum Pachadi Hot is a wholesome and delicious way to enjoy the goodness of turmeric with every meal.",
-    "price": "159.0",
-    "available": false,
-    "images": [
-      "/assets/ref-521f3356e640.jpg"
-    ],
-    "options": [
-      "300g",
-      "500g",
-      "1 Kg"
-    ],
-    "category": "pickles",
-    "url": "/products/turum-pachadi-hot"
-  },
-  {
-    "handle": "turum-pachadi-sweet",
-    "title": "Turum Pachadi Sweet",
-    "description": "Ammamma’s Turum pachadi Sweet is a delightful fusion of fresh turmeric, natural sweetness, and aromatic spices, creating a unique balance of flavor in every spoonful. Made in small batches using traditional homemade methods, it combines the earthy richness of turmeric with a gentle sweetness for a comforting and versatile taste. Perfect as a side with rice, rotis, dosas, or festive meals, it adds warmth and flavor to your plate. Free from unnecessary additives, Ammamma’s Turum pachadi Sweet offers a delicious homemade touch with the goodness of turmeric.",
-    "price": "149.0",
-    "available": false,
-    "images": [
-      "/assets/ref-d64cd9fbd76f.jpg"
-    ],
-    "options": [
-      "300g",
-      "500g",
-      "1 Kg"
-    ],
-    "category": "pickles",
-    "url": "/products/turum-pachadi-sweet"
   },
   {
     "handle": "wheels-papad",

@@ -6,17 +6,24 @@ STUDIO=json.loads((R/'brand-assets/studio-products.json').read_text(encoding='ut
 legacy_file=R/'brand-assets/legacy-studio-products.json'
 if legacy_file.exists():
     STUDIO['products'].update(json.loads(legacy_file.read_text(encoding='utf-8')))
+PICKLES=json.loads((R/'brand-assets/pickle-label-catalogue.json').read_text(encoding='utf-8'))
+STUDIO['products'].update(PICKLES['products'])
 def apply_studio_catalog(products,pages):
+    hidden=set(PICKLES['hidden'])
+    products[:]=[p for p in products if p['handle'] not in hidden]
+    pages[:]=[p for p in pages if p['path'].split('/')[-1] not in hidden]
     for p in products:
         shot=STUDIO['products'].get(p['handle'])
         if not shot or not (R/'theme/assets'/shot['asset']).is_file():continue
         p.setdefault('captured_images',list(p['images']))
+        if p['handle'] in PICKLES['products']:
+            p['captured_images']=['/assets/'+PICKLES['products'][p['handle']]['label']]
         p['studio_title']=shot['title'];p['studio_pack']=shot['pack'];p['studio_scale']=shot['scale']
         p['title']=shot['title']+(' '+shot['pack'] if shot['pack'] else '')
         p['images']=list(dict.fromkeys(['/assets/'+shot['asset'],*p['captured_images']]))
         if 'options' in shot:p['options']=shot['options']
-        if p['handle'] in ['mango-pickle-300g','lemon-pickle-300g']:
-            p['description']=re.sub(r'300\s*g\b','250 g',p['description'],flags=re.I)
+        if p['handle'] in PICKLES['products']:
+            p['description']=re.sub(r'250\s*g\b','300 g',p['description'],flags=re.I)
         if p['handle']=='cow-ghee':p['description']=re.sub(r'200\s*ml\b','250 ml',p['description'],flags=re.I)
         for page in pages:
             if page['path']==p['url']:page['title']=p['title']+" | Ammamma’s"

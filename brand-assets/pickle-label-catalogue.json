@@ -1,0 +1,155 @@
+{
+  "source": "Ammamma's Pickle Label Design 23x4.2.pdf",
+  "pack": "300 g",
+  "hidden": [
+    "bellam-avakay",
+    "maagai",
+    "turum-pachadi-hot",
+    "turum-pachadi-sweet"
+  ],
+  "products": {
+    "mango-pickle-300g": {
+      "page": 1,
+      "title": "Mango Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-mango-pickle-300g.png",
+      "cutout": "studio-pickle-cutout-mango-pickle-300g.png",
+      "label": "pickle-label-mango-pickle-300g.png",
+      "mrp": 159
+    },
+    "tomato-pickle-300g-copy": {
+      "page": 2,
+      "title": "Tomato Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-tomato-pickle-300g-copy.png",
+      "cutout": "studio-pickle-cutout-tomato-pickle-300g-copy.png",
+      "label": "pickle-label-tomato-pickle-300g-copy.png",
+      "mrp": 159
+    },
+    "lemon-pickle-300g": {
+      "page": 3,
+      "title": "Lemon Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-lemon-pickle-300g.png",
+      "cutout": "studio-pickle-cutout-lemon-pickle-300g.png",
+      "label": "pickle-label-lemon-pickle-300g.png",
+      "mrp": 199
+    },
+    "gongura-pickle-300g": {
+      "page": 4,
+      "title": "Gongura Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-gongura-pickle-300g.png",
+      "cutout": "studio-pickle-cutout-gongura-pickle-300g.png",
+      "label": "pickle-label-gongura-pickle-300g.png",
+      "mrp": 199
+    },
+    "ammammas-red-chilli-gongura": {
+      "page": 5,
+      "title": "Red Chilli Gongura Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-ammammas-red-chilli-gongura.png",
+      "cutout": "studio-pickle-cutout-ammammas-red-chilli-gongura.png",
+      "label": "pickle-label-ammammas-red-chilli-gongura.png",
+      "mrp": 149
+    },
+    "ammammas-ginger-pickle": {
+      "page": 6,
+      "title": "Ginger Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-ammammas-ginger-pickle.png",
+      "cutout": "studio-pickle-cutout-ammammas-ginger-pickle.png",
+      "label": "pickle-label-ammammas-ginger-pickle.png",
+      "mrp": 149
+    },
+    "tamarind-pickle-300g-copy": {
+      "page": 7,
+      "title": "Tamarind Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-tamarind-pickle-300g-copy.png",
+      "cutout": "studio-pickle-cutout-tamarind-pickle-300g-copy.png",
+      "label": "pickle-label-tamarind-pickle-300g-copy.png",
+      "mrp": 149
+    },
+    "ammammas-amla-pickle": {
+      "page": 8,
+      "title": "Amla Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-ammammas-amla-pickle.png",
+      "cutout": "studio-pickle-cutout-ammammas-amla-pickle.png",
+      "label": "pickle-label-ammammas-amla-pickle.png",
+      "mrp": 149
+    },
+    "mixed-vegetable-pickle-300g": {
+      "page": 9,
+      "title": "Mixed Vegetables Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-mixed-vegetable-pickle-300g.png",
+      "cutout": "studio-pickle-cutout-mixed-vegetable-pickle-300g.png",
+      "label": "pickle-label-mixed-vegetable-pickle-300g.png",
+      "mrp": 149
+    },
+    "cauliflower-pickle": {
+      "page": 10,
+      "title": "Cauliflower Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-cauliflower-pickle.png",
+      "cutout": "studio-pickle-cutout-cauliflower-pickle.png",
+      "label": "pickle-label-cauliflower-pickle.png",
+      "mrp": 149
+    },
+    "red-chilli-pickle": {
+      "page": 11,
+      "title": "Red Chilli Pickle",
+      "pack": "300 g",
+      "options": [
+        "300g"
+      ],
+      "scale": 1,
+      "asset": "studio-pickle-cutout-red-chilli-pickle.png",
+      "cutout": "studio-pickle-cutout-red-chilli-pickle.png",
+      "label": "pickle-label-red-chilli-pickle.png",
+      "mrp": 149
+    }
+  }
+}
