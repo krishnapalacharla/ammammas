@@ -47,7 +47,7 @@ window.initGrannyVisit=function(){
  close.onclick=()=>{dismissed=true;clearTimeout(timer);clearTimeout(holdTimer);clearTimeout(fadeTimer);popup.classList.remove('is-visible');setTimeout(()=>popup.hidden=true,1100)};
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&visible)close.click()});
  document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(timer);if(visible)hide()}else if(!visible)schedule(5000)});
- document.addEventListener('focusin',e=>{if(visible&&e.target.matches('input,textarea,select,[contenteditable=true]'))hide()});
+ document.addEventListener('focus',e=>{if(!popup.hidden&&e.target.matches('input,textarea,select,[contenteditable=true]'))hide()},true);
  schedule(3000+Math.random()*2000);
 };
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>window.initGrannyVisit());else window.initGrannyVisit();
