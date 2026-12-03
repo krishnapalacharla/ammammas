@@ -21,7 +21,7 @@ window.initGrannyVisit=function(){
   'You are never too grown up for my lap.'
  ];
  const popup=document.createElement('aside');popup.className='granny-visit';popup.hidden=true;
- const image=document.createElement('img');image.alt='';image.src=document.querySelector('.brand-logo').src.replace('ammammas-logo.svg','ammammas-granny.svg');
+ const image=document.createElement('img');image.alt='';image.src=new URL('ammammas-granny.svg',document.querySelector('.brand-logo').src).href;
  const copy=document.createElement('div');copy.className='granny-visit-copy';
  const label=document.createElement('span');label.textContent='Ammamma says';
  const line=document.createElement('p');line.setAttribute('role','status');line.setAttribute('aria-live','polite');line.setAttribute('aria-atomic','true');

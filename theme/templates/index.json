@@ -12,9 +12,6 @@
     "heritage-arrivals": {
       "type": "heritage-arrivals"
     },
-    "heritage-bundles": {
-      "type": "heritage-bundles"
-    },
     "heritage-story": {
       "type": "heritage-story"
     },
@@ -29,6 +26,9 @@
     },
     "heritage-newsletter": {
       "type": "heritage-newsletter"
+    },
+    "heritage-pantry-interlude": {
+      "type": "heritage-pantry-interlude"
     }
   },
   "order": [
@@ -36,7 +36,7 @@
     "heritage-categories",
     "heritage-featured",
     "heritage-arrivals",
-    "heritage-bundles",
+    "heritage-pantry-interlude",
     "heritage-story",
     "heritage-promise",
     "heritage-testimonials",

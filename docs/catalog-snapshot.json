@@ -6,11 +6,18 @@
     "price": "100.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ajwain-papad.jpg",
       "/assets/ref-cafde0af0f2c.jpg"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/ajwain-papad"
+    "url": "/products/ajwain-papad",
+    "captured_images": [
+      "/assets/ref-cafde0af0f2c.jpg"
+    ],
+    "studio_title": "Ajwain Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-amla-pickle",
@@ -38,13 +45,22 @@
     "price": "45.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ammammas-coconut-chana-chutney.jpg",
       "/assets/ref-181f3e80cb32.jpg",
       "/assets/ref-b42559fa1556.jpg",
       "/assets/ref-d6c8982d794e.png"
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/ammammas-coconut-chana-chutney"
+    "url": "/products/ammammas-coconut-chana-chutney",
+    "captured_images": [
+      "/assets/ref-181f3e80cb32.jpg",
+      "/assets/ref-b42559fa1556.jpg",
+      "/assets/ref-d6c8982d794e.png"
+    ],
+    "studio_title": "Ammamma's Coconut Chana Chutney",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-crispy-triangle-frym",
@@ -53,7 +69,7 @@
     "price": "50",
     "available": true,
     "images": [
-      "/assets/studio-triangle-fryums.jpg",
+      "/assets/studio-legacy-ammammas-crispy-triangle-frym.jpg",
       "/assets/ref-3c15c22a5a33.png"
     ],
     "options": [],
@@ -64,7 +80,7 @@
     ],
     "studio_title": "Crispy Triangle Fryums",
     "studio_pack": "",
-    "studio_scale": 0.95
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-curd-chillies-papad",
@@ -73,11 +89,18 @@
     "price": "100",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ammammas-curd-chillies-papad.jpg",
       "/assets/ref-32206a7d0597.jpg"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/ammammas-curd-chillies-papad"
+    "url": "/products/ammammas-curd-chillies-papad",
+    "captured_images": [
+      "/assets/ref-32206a7d0597.jpg"
+    ],
+    "studio_title": "Curd Chillies",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-curry-leaf-podi",
@@ -86,6 +109,7 @@
     "price": "99.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ammammas-curry-leaf-podi.jpg",
       "/assets/ref-184daf2988d9.png",
       "/assets/ref-0adb72a8f594.png",
       "/assets/ref-b01dc059dca2.png",
@@ -95,7 +119,18 @@
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/ammammas-curry-leaf-podi"
+    "url": "/products/ammammas-curry-leaf-podi",
+    "captured_images": [
+      "/assets/ref-184daf2988d9.png",
+      "/assets/ref-0adb72a8f594.png",
+      "/assets/ref-b01dc059dca2.png",
+      "/assets/ref-b82f5f0fd34f.png",
+      "/assets/ref-4656b409b410.png",
+      "/assets/ref-e0386e5e39d7.png"
+    ],
+    "studio_title": "Curry Leaf Podi",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-dalmoth",
@@ -104,12 +139,20 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ammammas-dalmoth.jpg",
       "/assets/ref-cdfbefa82847.png",
       "/assets/ref-2909f61016d5.png"
     ],
     "options": [],
     "category": "snacks",
-    "url": "/products/ammammas-dalmoth"
+    "url": "/products/ammammas-dalmoth",
+    "captured_images": [
+      "/assets/ref-cdfbefa82847.png",
+      "/assets/ref-2909f61016d5.png"
+    ],
+    "studio_title": "Ammamma's Dalmoth",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-dosa-idly-batter-0-5-kg",
@@ -118,13 +161,22 @@
     "price": "60.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ammammas-dosa-idly-batter-0-5-kg.jpg",
       "/assets/ref-81bf87dfe728.png",
       "/assets/ref-7e4795c370ac.png",
       "/assets/ref-c8f2c09e9606.png"
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/ammammas-dosa-idly-batter-0-5-kg"
+    "url": "/products/ammammas-dosa-idly-batter-0-5-kg",
+    "captured_images": [
+      "/assets/ref-81bf87dfe728.png",
+      "/assets/ref-7e4795c370ac.png",
+      "/assets/ref-c8f2c09e9606.png"
+    ],
+    "studio_title": "Ammamma's Dosa-Idly Batter 0.5 KG",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-flax-seed-podi",
@@ -133,6 +185,7 @@
     "price": "99.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ammammas-flax-seed-podi.jpg",
       "/assets/ref-ce02905112c9.png",
       "/assets/ref-7a6ac710f6ce.png",
       "/assets/ref-4a19d1c17384.png",
@@ -142,7 +195,18 @@
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/ammammas-flax-seed-podi"
+    "url": "/products/ammammas-flax-seed-podi",
+    "captured_images": [
+      "/assets/ref-ce02905112c9.png",
+      "/assets/ref-7a6ac710f6ce.png",
+      "/assets/ref-4a19d1c17384.png",
+      "/assets/ref-8a4e780306ee.png",
+      "/assets/ref-11e76d14476b.png",
+      "/assets/ref-8ec2312930b3.png"
+    ],
+    "studio_title": "Flax Seed Podi",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-gavvalu",
@@ -151,12 +215,20 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ammammas-gavvalu.jpg",
       "/assets/ref-69a877db4b90.png",
       "/assets/ref-3c54ed9f3742.png"
     ],
     "options": [],
     "category": "",
-    "url": "/products/ammammas-gavvalu"
+    "url": "/products/ammammas-gavvalu",
+    "captured_images": [
+      "/assets/ref-69a877db4b90.png",
+      "/assets/ref-3c54ed9f3742.png"
+    ],
+    "studio_title": "Ammamma's Gavvalu",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-ginger-chutney",
@@ -165,13 +237,22 @@
     "price": "45.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ammammas-ginger-chutney.jpg",
       "/assets/ref-bd99cc983418.jpg",
       "/assets/ref-19582def7ac1.jpg",
       "/assets/ref-ac4414608491.png"
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/ammammas-ginger-chutney"
+    "url": "/products/ammammas-ginger-chutney",
+    "captured_images": [
+      "/assets/ref-bd99cc983418.jpg",
+      "/assets/ref-19582def7ac1.jpg",
+      "/assets/ref-ac4414608491.png"
+    ],
+    "studio_title": "Ammamma's Ginger Chutney",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-ginger-pickle",
@@ -200,6 +281,7 @@
     "price": "99.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ammammas-kandipodi.jpg",
       "/assets/ref-7e205cc888c5.png",
       "/assets/ref-c547b29d766c.png",
       "/assets/ref-852c17972561.png",
@@ -209,7 +291,18 @@
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/ammammas-kandipodi"
+    "url": "/products/ammammas-kandipodi",
+    "captured_images": [
+      "/assets/ref-7e205cc888c5.png",
+      "/assets/ref-c547b29d766c.png",
+      "/assets/ref-852c17972561.png",
+      "/assets/ref-1d7f8060fa8e.png",
+      "/assets/ref-e17aad5a0de5.png",
+      "/assets/ref-3f98d1199e4c.png"
+    ],
+    "studio_title": "Kandi Podi",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-moringa-leaf-podi",
@@ -218,6 +311,7 @@
     "price": "99.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ammammas-moringa-leaf-podi.jpg",
       "/assets/ref-b078bfdf7808.png",
       "/assets/ref-a9218852a6ee.png",
       "/assets/ref-0ba52f17d46e.png",
@@ -227,7 +321,18 @@
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/ammammas-moringa-leaf-podi"
+    "url": "/products/ammammas-moringa-leaf-podi",
+    "captured_images": [
+      "/assets/ref-b078bfdf7808.png",
+      "/assets/ref-a9218852a6ee.png",
+      "/assets/ref-0ba52f17d46e.png",
+      "/assets/ref-9da54a73e219.png",
+      "/assets/ref-568d653c02aa.png",
+      "/assets/ref-d9e5e9dff63e.png"
+    ],
+    "studio_title": "Moringa Leaf Podi",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-nalla-karam",
@@ -236,7 +341,7 @@
     "price": "99.0",
     "available": true,
     "images": [
-      "/assets/studio-karam.jpg",
+      "/assets/studio-legacy-ammammas-nalla-karam.jpg",
       "/assets/ref-7bfa05e7228a.png",
       "/assets/ref-c1c488e2fcc9.png",
       "/assets/ref-ecb8306f17ff.png",
@@ -259,7 +364,7 @@
     ],
     "studio_title": "Nalla Karam",
     "studio_pack": "250 g",
-    "studio_scale": 0.92
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-peanut-chutney",
@@ -268,13 +373,22 @@
     "price": "45.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ammammas-peanut-chutney.jpg",
       "/assets/ref-1529764ef3f8.jpg",
       "/assets/ref-85ee4439cb59.jpg",
       "/assets/ref-8a87d6fd5d1b.png"
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/ammammas-peanut-chutney"
+    "url": "/products/ammammas-peanut-chutney",
+    "captured_images": [
+      "/assets/ref-1529764ef3f8.jpg",
+      "/assets/ref-85ee4439cb59.jpg",
+      "/assets/ref-8a87d6fd5d1b.png"
+    ],
+    "studio_title": "Ammamma's Peanut Chutney",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-red-chilli-gongura",
@@ -301,7 +415,7 @@
     "price": "50.0",
     "available": true,
     "images": [
-      "/assets/studio-ring-fryums.jpg",
+      "/assets/studio-legacy-ammammas-ring-fryums.jpg",
       "/assets/ref-fc4afd01ea31.png"
     ],
     "options": [],
@@ -312,7 +426,7 @@
     ],
     "studio_title": "Ring Fryums",
     "studio_pack": "",
-    "studio_scale": 0.95
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-tomato-chutney",
@@ -321,13 +435,22 @@
     "price": "45.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ammammas-tomato-chutney.jpg",
       "/assets/ref-84c8a566c6d7.jpg",
       "/assets/ref-69707871f0e7.jpg",
       "/assets/ref-038b9a5f79fc.png"
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/ammammas-tomato-chutney"
+    "url": "/products/ammammas-tomato-chutney",
+    "captured_images": [
+      "/assets/ref-84c8a566c6d7.jpg",
+      "/assets/ref-69707871f0e7.jpg",
+      "/assets/ref-038b9a5f79fc.png"
+    ],
+    "studio_title": "Ammamma's Tomato Chutney",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-tube-fryums",
@@ -336,7 +459,7 @@
     "price": "50.0",
     "available": true,
     "images": [
-      "/assets/studio-tube-fryums.jpg",
+      "/assets/studio-legacy-ammammas-tube-fryums.jpg",
       "/assets/ref-b30d99a7a74b.png"
     ],
     "options": [],
@@ -347,7 +470,7 @@
     ],
     "studio_title": "Tube Fryums",
     "studio_pack": "",
-    "studio_scale": 0.84
+    "studio_scale": 1
   },
   {
     "handle": "ammammas-velluli-karam",
@@ -356,6 +479,7 @@
     "price": "99.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ammammas-velluli-karam.jpg",
       "/assets/ref-70ed360a6ce1.png",
       "/assets/ref-52acb280aac5.png",
       "/assets/ref-4e8f05273b45.png",
@@ -365,7 +489,18 @@
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/ammammas-velluli-karam"
+    "url": "/products/ammammas-velluli-karam",
+    "captured_images": [
+      "/assets/ref-70ed360a6ce1.png",
+      "/assets/ref-52acb280aac5.png",
+      "/assets/ref-4e8f05273b45.png",
+      "/assets/ref-84f14b9f6b6f.png",
+      "/assets/ref-786e984a9350.png",
+      "/assets/ref-8b3aea98203c.png"
+    ],
+    "studio_title": "Velluli Karam",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "bellam-avakay",
@@ -391,11 +526,18 @@
     "price": "130.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-bellam-zedilu-250g.jpg",
       "/assets/ref-f630cd7ff5f1.png"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/bellam-zedilu-250g"
+    "url": "/products/bellam-zedilu-250g",
+    "captured_images": [
+      "/assets/ref-f630cd7ff5f1.png"
+    ],
+    "studio_title": "Bellam Zedilu - 250g",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "boondi",
@@ -404,6 +546,7 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-boondi.jpg",
       "/assets/ref-e2eef065f786.jpg",
       "/assets/ref-0944a12b0173.jpg"
     ],
@@ -412,7 +555,14 @@
       "500g"
     ],
     "category": "snacks",
-    "url": "/products/boondi"
+    "url": "/products/boondi",
+    "captured_images": [
+      "/assets/ref-e2eef065f786.jpg",
+      "/assets/ref-0944a12b0173.jpg"
+    ],
+    "studio_title": "Boondi",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "buffalo-ghee-200ml",
@@ -421,13 +571,22 @@
     "price": "249.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-buffalo-ghee-200ml.jpg",
       "/assets/ref-40a82989f9bf.jpg",
       "/assets/ref-df9b1ee12edb.jpg",
       "/assets/ref-2caff65cd580.jpg"
     ],
     "options": [],
     "category": "ghee",
-    "url": "/products/buffalo-ghee-200ml"
+    "url": "/products/buffalo-ghee-200ml",
+    "captured_images": [
+      "/assets/ref-40a82989f9bf.jpg",
+      "/assets/ref-df9b1ee12edb.jpg",
+      "/assets/ref-2caff65cd580.jpg"
+    ],
+    "studio_title": "Buffalo Ghee 200ml",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "buffalo-ghee",
@@ -436,13 +595,22 @@
     "price": "599.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-buffalo-ghee.jpg",
       "/assets/ref-719ab95a6e19.jpg",
       "/assets/ref-c3b43b8ed10d.jpg",
       "/assets/ref-9a830436a971.jpg"
     ],
     "options": [],
     "category": "ghee",
-    "url": "/products/buffalo-ghee"
+    "url": "/products/buffalo-ghee",
+    "captured_images": [
+      "/assets/ref-719ab95a6e19.jpg",
+      "/assets/ref-c3b43b8ed10d.jpg",
+      "/assets/ref-9a830436a971.jpg"
+    ],
+    "studio_title": "Buffalo Ghee 500ml",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "cauliflower-pickle",
@@ -475,12 +643,20 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-chakodi.jpg",
       "/assets/ref-7022be54ea82.jpg",
       "/assets/ref-1c18726d9242.jpg"
     ],
     "options": [],
     "category": "snacks",
-    "url": "/products/chakodi"
+    "url": "/products/chakodi",
+    "captured_images": [
+      "/assets/ref-7022be54ea82.jpg",
+      "/assets/ref-1c18726d9242.jpg"
+    ],
+    "studio_title": "Chekodi",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "chekkalu",
@@ -489,12 +665,20 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-chekkalu.jpg",
       "/assets/ref-1be3d6a92d14.jpg",
       "/assets/ref-636ef227bb72.jpg"
     ],
     "options": [],
     "category": "snacks",
-    "url": "/products/chekkalu"
+    "url": "/products/chekkalu",
+    "captured_images": [
+      "/assets/ref-1be3d6a92d14.jpg",
+      "/assets/ref-636ef227bb72.jpg"
+    ],
+    "studio_title": "Chekkalu",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "chilli-powder",
@@ -503,6 +687,7 @@
     "price": "98.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-chilli-powder.jpg",
       "/assets/ref-ddecbe54eeb1.jpg"
     ],
     "options": [
@@ -511,7 +696,13 @@
       "500g"
     ],
     "category": "spices",
-    "url": "/products/chilli-powder"
+    "url": "/products/chilli-powder",
+    "captured_images": [
+      "/assets/ref-ddecbe54eeb1.jpg"
+    ],
+    "studio_title": "Chilli Powder",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "cow-ghee-500ml",
@@ -520,7 +711,7 @@
     "price": "599.0",
     "available": false,
     "images": [
-      "/assets/studio-ghee-500.jpg",
+      "/assets/studio-legacy-cow-ghee-500ml.jpg",
       "/assets/ref-f8898275cf7d.jpg",
       "/assets/ref-8094a03c117e.jpg",
       "/assets/ref-af28bfc8e956.jpg"
@@ -537,7 +728,7 @@
     ],
     "studio_title": "Cow Ghee",
     "studio_pack": "500 ml",
-    "studio_scale": 0.92
+    "studio_scale": 1
   },
   {
     "handle": "cow-ghee",
@@ -546,7 +737,7 @@
     "price": "249.0",
     "available": false,
     "images": [
-      "/assets/studio-ghee-250.jpg",
+      "/assets/studio-legacy-cow-ghee.jpg",
       "/assets/ref-b5f14b499b2a.jpg",
       "/assets/ref-61500ebd404d.jpg",
       "/assets/ref-a9d9000d75ad.jpg"
@@ -563,7 +754,7 @@
     ],
     "studio_title": "Cow Ghee",
     "studio_pack": "250 ml",
-    "studio_scale": 0.99
+    "studio_scale": 1
   },
   {
     "handle": "dhaniya-powder",
@@ -572,7 +763,7 @@
     "price": "49.0",
     "available": false,
     "images": [
-      "/assets/studio-coriander.jpg",
+      "/assets/studio-legacy-dhaniya-powder.jpg",
       "/assets/ref-41e77332b688.jpg"
     ],
     "options": [
@@ -585,7 +776,7 @@
     ],
     "studio_title": "Coriander Powder",
     "studio_pack": "250 g",
-    "studio_scale": 0.92
+    "studio_scale": 1
   },
   {
     "handle": "garam-masala",
@@ -594,11 +785,18 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-garam-masala.jpg",
       "/assets/ref-0739d2724ffd.jpg"
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/garam-masala"
+    "url": "/products/garam-masala",
+    "captured_images": [
+      "/assets/ref-0739d2724ffd.jpg"
+    ],
+    "studio_title": "Garam Masala",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "gongura-pickle-300g",
@@ -627,6 +825,7 @@
     "price": "99.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-idli-dosa-batter-1kg.jpg",
       "/assets/ref-f344622a0026.png",
       "/assets/ref-fc4320b67f70.jpg",
       "/assets/ref-0a91ac444d7b.jpg",
@@ -637,7 +836,19 @@
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/idli-dosa-batter-1kg"
+    "url": "/products/idli-dosa-batter-1kg",
+    "captured_images": [
+      "/assets/ref-f344622a0026.png",
+      "/assets/ref-fc4320b67f70.jpg",
+      "/assets/ref-0a91ac444d7b.jpg",
+      "/assets/ref-debfd9fbb88d.jpg",
+      "/assets/ref-6190eefd866a.jpg",
+      "/assets/ref-38a94c51dd33.jpg",
+      "/assets/ref-b7ec44946b36.jpg"
+    ],
+    "studio_title": "Idli Dosa Batter (1kg)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "jantikalu",
@@ -646,7 +857,7 @@
     "price": "99.0",
     "available": false,
     "images": [
-      "/assets/studio-janthikalu.jpg",
+      "/assets/studio-legacy-jantikalu.jpg",
       "/assets/ref-45feb2b76081.jpg",
       "/assets/ref-0e3a7c13bcef.jpg"
     ],
@@ -659,7 +870,7 @@
     ],
     "studio_title": "Janthikalu",
     "studio_pack": "",
-    "studio_scale": 0.91
+    "studio_scale": 1
   },
   {
     "handle": "jeera-powder",
@@ -668,11 +879,18 @@
     "price": "80.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-jeera-powder.jpg",
       "/assets/ref-33f93ea2d4fb.jpg"
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/jeera-powder"
+    "url": "/products/jeera-powder",
+    "captured_images": [
+      "/assets/ref-33f93ea2d4fb.jpg"
+    ],
+    "studio_title": "Jeera Powder",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "lemon-pickle-300g",
@@ -746,11 +964,18 @@
     "price": "100.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-masala-papad.jpg",
       "/assets/ref-12edd28d4229.png"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/masala-papad"
+    "url": "/products/masala-papad",
+    "captured_images": [
+      "/assets/ref-12edd28d4229.png"
+    ],
+    "studio_title": "Masala Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "masala-sago-papad",
@@ -759,11 +984,18 @@
     "price": "90.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-masala-sago-papad.jpg",
       "/assets/ref-fdc6601c845c.jpg"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/masala-sago-papad"
+    "url": "/products/masala-sago-papad",
+    "captured_images": [
+      "/assets/ref-fdc6601c845c.jpg"
+    ],
+    "studio_title": "Masala Sago Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "methi-chapati-pack-of-10",
@@ -772,6 +1004,7 @@
     "price": "94.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-methi-chapati-pack-of-10.jpg",
       "/assets/ref-11d9d56eeac3.png",
       "/assets/ref-0de0d95d2a81.png",
       "/assets/ref-9547be45924d.jpg",
@@ -779,7 +1012,16 @@
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/methi-chapati-pack-of-10"
+    "url": "/products/methi-chapati-pack-of-10",
+    "captured_images": [
+      "/assets/ref-11d9d56eeac3.png",
+      "/assets/ref-0de0d95d2a81.png",
+      "/assets/ref-9547be45924d.jpg",
+      "/assets/ref-3de589406d94.jpg"
+    ],
+    "studio_title": "Methi Chapati (Pack of 10)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "mixed-vegetable-pickle-300g",
@@ -806,11 +1048,18 @@
     "price": "100.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-moong-papad.jpg",
       "/assets/ref-34c9c3e6e1ec.png"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/moong-papad"
+    "url": "/products/moong-papad",
+    "captured_images": [
+      "/assets/ref-34c9c3e6e1ec.png"
+    ],
+    "studio_title": "Moong Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "moringa-chapati-pack-of-5",
@@ -819,6 +1068,7 @@
     "price": "94.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-moringa-chapati-pack-of-5.jpg",
       "/assets/ref-a10cfd88c5a2.jpg",
       "/assets/ref-49cdda679ae9.jpg",
       "/assets/ref-7ecaaefd9acc.jpg",
@@ -827,7 +1077,17 @@
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/moringa-chapati-pack-of-5"
+    "url": "/products/moringa-chapati-pack-of-5",
+    "captured_images": [
+      "/assets/ref-a10cfd88c5a2.jpg",
+      "/assets/ref-49cdda679ae9.jpg",
+      "/assets/ref-7ecaaefd9acc.jpg",
+      "/assets/ref-2b3ab949317d.jpg",
+      "/assets/ref-3db8dad86336.png"
+    ],
+    "studio_title": "Moringa Chapati (Pack of 10)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "murukulu",
@@ -836,7 +1096,7 @@
     "price": "99.0",
     "available": false,
     "images": [
-      "/assets/studio-murukulu.jpg",
+      "/assets/studio-legacy-murukulu.jpg",
       "/assets/ref-996464a9ce30.jpg",
       "/assets/ref-6fbabf08e122.jpg"
     ],
@@ -849,7 +1109,7 @@
     ],
     "studio_title": "Kara Kara Murukulu",
     "studio_pack": "",
-    "studio_scale": 0.96
+    "studio_scale": 1
   },
   {
     "handle": "orange-candy",
@@ -858,11 +1118,18 @@
     "price": "60.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-orange-candy.jpg",
       "/assets/ref-44821ce2efde.jpg"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/orange-candy"
+    "url": "/products/orange-candy",
+    "captured_images": [
+      "/assets/ref-44821ce2efde.jpg"
+    ],
+    "studio_title": "Orange Candy - 200g",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "palli-chikki",
@@ -871,11 +1138,18 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-palli-chikki.jpg",
       "/assets/ref-b04b4b45e3ba.jpg"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/palli-chikki"
+    "url": "/products/palli-chikki",
+    "captured_images": [
+      "/assets/ref-b04b4b45e3ba.jpg"
+    ],
+    "studio_title": "Palli Chikki - 150g",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "palli-laddu-jumbo",
@@ -884,11 +1158,18 @@
     "price": "150.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-palli-laddu-jumbo.jpg",
       "/assets/ref-681c640992a0.jpg"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/palli-laddu-jumbo"
+    "url": "/products/palli-laddu-jumbo",
+    "captured_images": [
+      "/assets/ref-681c640992a0.jpg"
+    ],
+    "studio_title": "Palli Laddu (Jumbo) - 250g",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "palli-laddu",
@@ -897,11 +1178,18 @@
     "price": "100.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-palli-laddu.jpg",
       "/assets/ref-fd06bef8f9d8.jpg"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/palli-laddu"
+    "url": "/products/palli-laddu",
+    "captured_images": [
+      "/assets/ref-fd06bef8f9d8.jpg"
+    ],
+    "studio_title": "Palli Laddu - 150g",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "plain-papad-big",
@@ -910,11 +1198,18 @@
     "price": "120.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-plain-papad-big.jpg",
       "/assets/ref-2085894961e3.png"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/plain-papad-big"
+    "url": "/products/plain-papad-big",
+    "captured_images": [
+      "/assets/ref-2085894961e3.png"
+    ],
+    "studio_title": "Plain Papad (Big)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "plain-papad",
@@ -923,11 +1218,18 @@
     "price": "100.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-plain-papad.jpg",
       "/assets/ref-cd921d756bf1.png"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/plain-papad"
+    "url": "/products/plain-papad",
+    "captured_images": [
+      "/assets/ref-cd921d756bf1.png"
+    ],
+    "studio_title": "Plain Papad (Small)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "plain-parota-pack-of-5",
@@ -936,6 +1238,7 @@
     "price": "94.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-plain-parota-pack-of-5.jpg",
       "/assets/ref-1257c8c963eb.png",
       "/assets/ref-f46c7239e6c6.png",
       "/assets/ref-b9b6133ebe4b.png",
@@ -948,7 +1251,21 @@
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/plain-parota-pack-of-5"
+    "url": "/products/plain-parota-pack-of-5",
+    "captured_images": [
+      "/assets/ref-1257c8c963eb.png",
+      "/assets/ref-f46c7239e6c6.png",
+      "/assets/ref-b9b6133ebe4b.png",
+      "/assets/ref-f2e8e5396ae4.png",
+      "/assets/ref-3d3b7169bb82.png",
+      "/assets/ref-5683470f3bda.png",
+      "/assets/ref-b429955dcba0.png",
+      "/assets/ref-1c3872251720.png",
+      "/assets/ref-047dd104f58d.png"
+    ],
+    "studio_title": "Parota (Pack of 5)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "plain-poori-pack-of-15",
@@ -957,11 +1274,18 @@
     "price": "50.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-plain-poori-pack-of-15.jpg",
       "/assets/ref-fa31d7f87949.jpg"
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/plain-poori-pack-of-15"
+    "url": "/products/plain-poori-pack-of-15",
+    "captured_images": [
+      "/assets/ref-fa31d7f87949.jpg"
+    ],
+    "studio_title": "Poori (Pack of 10)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "plain-sago-papad",
@@ -970,11 +1294,18 @@
     "price": "100.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-plain-sago-papad.jpg",
       "/assets/ref-c1cbdc9a8cbf.jpg"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/plain-sago-papad"
+    "url": "/products/plain-sago-papad",
+    "captured_images": [
+      "/assets/ref-c1cbdc9a8cbf.jpg"
+    ],
+    "studio_title": "Plain Sago Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ragi-chapati-pack-of-10",
@@ -983,11 +1314,18 @@
     "price": "50.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-ragi-chapati-pack-of-10.jpg",
       "/assets/ref-c2b147a8914b.jpg"
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/ragi-chapati-pack-of-10"
+    "url": "/products/ragi-chapati-pack-of-10",
+    "captured_images": [
+      "/assets/ref-c2b147a8914b.jpg"
+    ],
+    "studio_title": "Ragi Chapati (Pack of 10)",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "red-chilli-pickle",
@@ -1013,11 +1351,18 @@
     "price": "100.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-red-chilli-sago-papad.jpg",
       "/assets/ref-0ff73c439231.jpg"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/red-chilli-sago-papad"
+    "url": "/products/red-chilli-sago-papad",
+    "captured_images": [
+      "/assets/ref-0ff73c439231.jpg"
+    ],
+    "studio_title": "Red Chilli Sago Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "ribbon-pakoda",
@@ -1026,12 +1371,20 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-ribbon-pakoda.jpg",
       "/assets/ref-d1bfce89cf0d.jpg",
       "/assets/ref-0bf964f87cac.jpg"
     ],
     "options": [],
     "category": "snacks",
-    "url": "/products/ribbon-pakoda"
+    "url": "/products/ribbon-pakoda",
+    "captured_images": [
+      "/assets/ref-d1bfce89cf0d.jpg",
+      "/assets/ref-0bf964f87cac.jpg"
+    ],
+    "studio_title": "Ribbon Pakodi",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "sambhar-masala",
@@ -1040,11 +1393,18 @@
     "price": "79.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-sambhar-masala.jpg",
       "/assets/ref-bddba89b269b.jpg"
     ],
     "options": [],
     "category": "spices",
-    "url": "/products/sambhar-masala"
+    "url": "/products/sambhar-masala",
+    "captured_images": [
+      "/assets/ref-bddba89b269b.jpg"
+    ],
+    "studio_title": "Sambhar Masala",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "special-triple-seed-laddu",
@@ -1053,11 +1413,18 @@
     "price": "150.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-special-triple-seed-laddu.jpg",
       "/assets/ref-c572f075d433.png"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/special-triple-seed-laddu"
+    "url": "/products/special-triple-seed-laddu",
+    "captured_images": [
+      "/assets/ref-c572f075d433.png"
+    ],
+    "studio_title": "flaxseed +pumpkin +sesame Triple Seed Laddu",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "spring-papad",
@@ -1066,11 +1433,18 @@
     "price": "120.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-spring-papad.jpg",
       "/assets/ref-e058706f3c7d.jpg"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/spring-papad"
+    "url": "/products/spring-papad",
+    "captured_images": [
+      "/assets/ref-e058706f3c7d.jpg"
+    ],
+    "studio_title": "Spring Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "tamarind-pickle-300g-copy",
@@ -1099,11 +1473,18 @@
     "price": "110.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-till-laddu.jpg",
       "/assets/ref-9f9000d5083c.jpg"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/till-laddu"
+    "url": "/products/till-laddu",
+    "captured_images": [
+      "/assets/ref-9f9000d5083c.jpg"
+    ],
+    "studio_title": "Till Laddu - 150g",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "tilli-chikki",
@@ -1112,11 +1493,18 @@
     "price": "99.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-tilli-chikki.jpg",
       "/assets/ref-fdcac2f43b08.jpg"
     ],
     "options": [],
     "category": "retro",
-    "url": "/products/tilli-chikki"
+    "url": "/products/tilli-chikki",
+    "captured_images": [
+      "/assets/ref-fdcac2f43b08.jpg"
+    ],
+    "studio_title": "Till Chikki - 150g",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "tomato-pickle-300g-copy",
@@ -1143,6 +1531,7 @@
     "price": "49.0",
     "available": false,
     "images": [
+      "/assets/studio-legacy-turmeric-powder.jpg",
       "/assets/ref-b2eabf201e02.jpg"
     ],
     "options": [
@@ -1150,7 +1539,13 @@
       "200g"
     ],
     "category": "spices",
-    "url": "/products/turmeric-powder"
+    "url": "/products/turmeric-powder",
+    "captured_images": [
+      "/assets/ref-b2eabf201e02.jpg"
+    ],
+    "studio_title": "Turmeric Powder",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "turum-pachadi-hot",
@@ -1193,11 +1588,18 @@
     "price": "60.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-wheels-papad.jpg",
       "/assets/ref-7f7072501c2b.jpg"
     ],
     "options": [],
     "category": "fryum-factory",
-    "url": "/products/wheels-papad"
+    "url": "/products/wheels-papad",
+    "captured_images": [
+      "/assets/ref-7f7072501c2b.jpg"
+    ],
+    "studio_title": "Wheels Papad",
+    "studio_pack": "",
+    "studio_scale": 1
   },
   {
     "handle": "whole-wheat-chapati-pack-of-10",
@@ -1206,6 +1608,7 @@
     "price": "78.0",
     "available": true,
     "images": [
+      "/assets/studio-legacy-whole-wheat-chapati-pack-of-10.jpg",
       "/assets/ref-831f8be3c44a.png",
       "/assets/ref-913802ffcdb5.png",
       "/assets/ref-258683e9028e.jpg",
@@ -1218,6 +1621,20 @@
     ],
     "options": [],
     "category": "ready-to-cook",
-    "url": "/products/whole-wheat-chapati-pack-of-10"
+    "url": "/products/whole-wheat-chapati-pack-of-10",
+    "captured_images": [
+      "/assets/ref-831f8be3c44a.png",
+      "/assets/ref-913802ffcdb5.png",
+      "/assets/ref-258683e9028e.jpg",
+      "/assets/ref-ae295fbd8394.jpg",
+      "/assets/ref-04182f77cba3.jpg",
+      "/assets/ref-7fe6516aa799.jpg",
+      "/assets/ref-90723d2c035a.jpg",
+      "/assets/ref-1196995d5a32.jpg",
+      "/assets/ref-742e99436224.jpg"
+    ],
+    "studio_title": "Whole Wheat Chapati (Pack of 10)",
+    "studio_pack": "",
+    "studio_scale": 1
   }
 ]
