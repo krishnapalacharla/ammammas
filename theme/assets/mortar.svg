@@ -1,20 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 148" fill="none" stroke="#77290d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" id="kitchen-still"><style>
-.hearth-smoke{transform-box:fill-box;transform-origin:50% 100%;animation:hearth-rise 9s ease-in-out infinite;animation-delay:var(--delay,0s)}
-.smoke-ribbon-core{animation:ribbon-curl 9s ease-in-out infinite;animation-delay:var(--delay,0s)}
+.hearth-smoke{opacity:1}
+.smoke-ribbon{animation-duration:4.8s;animation-timing-function:linear;animation-iteration-count:infinite;animation-delay:var(--delay,0s)}
 .kitchen-steam{opacity:.6;animation:steam-rise 6s ease-out infinite;animation-delay:var(--delay,0s)}
 .tree-crown{transform-origin:773px 158px;animation:leaf-breeze 9s ease-in-out infinite}
 .palm-breeze{transform-origin:1330px 270px;animation:leaf-breeze 11s ease-in-out infinite reverse}
 .stove-flame{transform-box:fill-box;transform-origin:50% 100%;animation:stove-flicker 1.7s ease-in-out infinite;animation-delay:var(--delay,0s)}
 .phone-ring{animation:phone-warmth 8s ease-in-out infinite}
 .working-pestle{transform-origin:94px 65px;animation:pestle-work 4.5s ease-in-out infinite}
-@keyframes hearth-rise{0%,100%{transform:skewX(-4deg)}50%{transform:skewX(5deg)}}
-@keyframes ribbon-curl{0%,100%{d:path("M0 0C8 -14 12 -22 -4 -31C-35 -48 -35 -60 9 -70C45 -78 46 -96 19 -108C59 -92 53 -72 14 -63C-20 -54 -20 -46 0 -36C20 -22 6 -11 0 0Z")}50%{d:path("M0 0C-4 -12 17 -22 0 -34C-24 -52 -23 -61 16 -72C54 -82 41 -99 14 -110C58 -92 60 -74 21 -64C-11 -53 -13 -48 5 -37C26 -22 4 -10 0 0Z")}}
 @keyframes steam-rise{0%{opacity:0;transform:translate(0,3px)}25%{opacity:.8}65%{opacity:.5}100%{opacity:0;transform:translate(3px,-13px)}}
 @keyframes leaf-breeze{0%,100%{transform:rotate(-.4deg)}50%{transform:rotate(.5deg)}}
 @keyframes stove-flicker{0%,100%{opacity:.6;transform:scaleY(.85)}35%{opacity:1;transform:scaleY(1.12)}65%{opacity:.7;transform:scaleY(.95)}}
 @keyframes phone-warmth{0%,72%,100%{opacity:.28}77%,87%{opacity:1}82%,92%{opacity:.4}}
 @keyframes pestle-work{0%,50%,100%{transform:rotate(0deg)}15%,65%{transform:rotate(-5deg)}30%,80%{transform:rotate(3deg)}}
-@media(prefers-reduced-motion:reduce){.hearth-smoke,.smoke-ribbon-core,.kitchen-steam,.tree-crown,.palm-breeze,.stove-flame,.phone-ring,.working-pestle{animation:none;transform:none}}
+@media(prefers-reduced-motion:reduce){.hearth-smoke,.smoke-ribbon,.kitchen-steam,.tree-crown,.palm-breeze,.stove-flame,.phone-ring,.working-pestle{animation:none;transform:none}}
 
-:root:target :is(.hearth-smoke,.smoke-ribbon-core,.kitchen-steam,.tree-crown,.palm-breeze,.stove-flame,.phone-ring,.working-pestle){animation:none;transform:none}
+:root:target :is(.hearth-smoke,.smoke-ribbon,.kitchen-steam,.tree-crown,.palm-breeze,.stove-flame,.phone-ring,.working-pestle){animation:none;transform:none}
 </style><path d="M33 68H115L104 109Q74 123 44 109ZM28 68H120M43 88Q70 102 105 88" /><defs><filter id="soft-kitchen-steam" x="-100%" y="-40%" width="300%" height="180%"><feGaussianBlur stdDeviation="1.1" /></filter></defs><path d="M83 61L106 27Q112 21 119 27Q125 32 119 39L97 62" class="working-pestle" style="--delay:0.0s" fill="none" stroke="#77290d" stroke-width="1.7" stroke-linecap="round" /></svg>

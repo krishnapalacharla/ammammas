@@ -42,3 +42,7 @@ Verified all seven SVGs load, animated screenshots differ over time, reduced-mot
 ### Smoke art direction refinement
 
 Replaced the blurred grey chimney clouds with layered filled S-curves inspired by the supplied ribbon-smoke reference. Tapered ochre, terracotta and warm brown ribbons gently sway and change curvature while remaining attached to the chimney mouths. Kitchen scenes now use pale cream vapour with a slight warm highlight instead of grey smoke, so cups and food read as warm rather than burnt. Browser frame checks confirm motion, no runtime errors, and zero frame changes with reduced motion.
+
+### Continuous smoke ripples
+
+Chimney ribbons now use travelling sine-wave curves converted into matching cubic paths, with eight interpolated phases and a continuous 4.8-second cycle. The base remains fixed at the chimney mouth; the wave travels upward through all three warm-colour layers. Removed the earlier rigid sway and subtle single-layer morph. Browser screenshot comparisons confirm movement in both chimney regions; reduced motion remains static.
