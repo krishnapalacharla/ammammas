@@ -38,3 +38,7 @@ Village chimneys now emit soft filled smoke clouds with blurred, irregular edges
 All repeated uses of these seven shared SVGs update together in the native theme and offline preview. Original artwork is preserved in brand-assets/line-art-originals and regenerated through scripts/animate_kitchen_art.py. Reduced motion uses both internal SVG media rules and a static fragment selected by the shared heritage runtime, including preference changes and dynamically loaded sections.
 
 Verified all seven SVGs load, animated screenshots differ over time, reduced-motion screenshots have zero changing pixels, and no browser runtime errors occur.
+
+### Smoke art direction refinement
+
+Replaced the blurred grey chimney clouds with layered filled S-curves inspired by the supplied ribbon-smoke reference. Tapered ochre, terracotta and warm brown ribbons gently sway and change curvature while remaining attached to the chimney mouths. Kitchen scenes now use pale cream vapour with a slight warm highlight instead of grey smoke, so cups and food read as warm rather than burnt. Browser frame checks confirm motion, no runtime errors, and zero frame changes with reduced motion.
