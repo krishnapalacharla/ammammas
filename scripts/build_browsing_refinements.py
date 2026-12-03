@@ -1,5 +1,6 @@
 """Finish browsing layout, complementary recommendations and shared offer assets."""
 from pathlib import Path
+from html import unescape
 import json,re
 R=Path(__file__).resolve().parents[1];T=R/'theme'
 data_path=R/'preview/reference-data.json';D=json.loads(data_path.read_text(encoding='utf-8'))
@@ -14,7 +15,7 @@ if not any(c['handle']=='cow-ghee' for c in D['campaigns']):D['campaigns'].appen
 for k in ['heritageHome']:
  D[k]=re.sub(r'<section[^>]*class="bundle-section".*?</section>','',D[k],flags=re.S)
  def price_reference(m):
-  amount=float(re.sub(r'[^0-9.]','',m[1]));ref=150 if amount==99 else math.ceil(amount*1.35/10)*10
+  amount=float(re.sub(r'[^0-9.]','',unescape(m[1])));ref=150 if amount==99 else math.ceil(amount*1.35/10)*10
   return '<span class="pantry-price"><del aria-label="Proposed reference price">&#8377;'+str(ref)+'</del> '+m[1]+'</span>'
  D[k]=re.sub(r'<span class="pantry-price">([^<]+)</span>',price_reference,D[k])
 # Small placements between the homepage shelves, rather than one giant campaign list.

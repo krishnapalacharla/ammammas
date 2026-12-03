@@ -10,3 +10,11 @@
 - Crossed-out amounts in the offline design are proposed reference prices requested for presentation, not verified historical selling prices or MRPs. Current selling prices and captured stock are unchanged. Native ads and cards use only real Shopify compare-at prices.
 
 Validation: complete preview/theme rebuild and Cloudflare export; JavaScript syntax; desktop 1440 px and mobile 390/320 px across home, catalogue, chapati, pickle, ghee, contact, story and recipes. Verified search, quick add, no horizontal overflow, complete product images, granny-only popup asset, contextual offer images, selection totals and multi-product local cart additions. Native live-store submission is not exercised against production.
+
+## Compact browsing follow-up
+
+Category pages show products before offers. The thirteen category links are replaced by one labelled selector; sorting remains alongside it. Smaller page titles and artwork reduce the space before the grid. Short categories keep standard-size product cards and use only the existing lower-page offer placement.
+
+Feature ads reduced from 270 px to 160 px on desktop (about 178 px on mobile). Rail ads also reduced. Captions wrap naturally without forced line breaks. A short product bob and pulsing label dot draw attention periodically, pause on hover/focus, and respect reduced-motion preferences. Landing typography is smaller and vertically centred; tablet banners use the original photograph ratio with the ad rail below.
+
+Checked category/product order, category options, ad size, motion and overflow at 1440, 1024, 820, 390 and 320 px. Selling prices remain unchanged. Fixed currency-entity parsing in the generator for proposed reference-price typography.
