@@ -9,8 +9,16 @@ function distribute(){
  const tabs=main.querySelector('.catalog-tabs');if(tabs){const select=document.createElement('select');select.className='catalog-category-select';select.setAttribute('aria-label','Choose product category');select.innerHTML=[...tabs.querySelectorAll('a')].map(a=>'<option value="'+esc(a.getAttribute('href'))+'" '+(a.hasAttribute('aria-current')?'selected':'')+'>'+esc(a.textContent)+'</option>').join('');select.onchange=()=>location.href=select.value;tabs.replaceWith(select)}
  const listing=document.querySelector('#catalog-results .product-grid,.collection-grid .product-grid,.catalog-illustrated~section .product-grid');
  if(listing){[8,20,32].forEach((offset,i)=>{const cards=[...listing.children].filter(n=>n.matches('.product-card'));if(cards.length>offset){const wrap=document.createElement('div');wrap.className='catalog-offer pantry-pair';wrap.innerHTML=placement(4+i*3)+placement(13+i);cards[offset].before(wrap)}});}
- // Editorial pages get a visible break after their opening, as well as the footer placement.
- if(!listing&&!document.querySelector('.photographic-hero,.product-detail')){const sections=[...main.querySelectorAll(':scope>section,:scope>div>section')];const target=sections[1]||sections[0];if(target){const wrap=document.createElement('section');wrap.className='container pantry-pair display-ad-break';wrap.innerHTML=placement(9)+placement(2);target.after(wrap)}}
+ const contact=main.querySelector('.contact-page'),recipes=main.querySelector('.recipe-index'),recipe=main.querySelector('.recipe-detail');
+ if(contact||recipes||recipe){
+  // Reuse two offers inside the reading flow; remove the automatic footer pair.
+  document.querySelectorAll('.display-ad-break').forEach(n=>n.remove());
+  const single=n=>{const wrap=document.createElement('div');wrap.className='editorial-offer';wrap.innerHTML=placement(n);return wrap};
+  if(contact){contact.querySelector('.contact-details')?.append(single(9));const end=contact.querySelector('.contact-ending');const wrap=single(2);wrap.classList.add('container');end?.before(wrap)}
+  if(recipes){const grid=recipes.querySelector('.recipe-card-grid'),offers=[single(9),single(2)];const arrange=()=>{offers.forEach(n=>n.remove());const cards=[...grid.querySelectorAll(':scope>.recipe-card')].filter(n=>!n.hidden&&getComputedStyle(n).display!=='none');const columns=getComputedStyle(grid).gridTemplateColumns.split(' ').length,step=columns>1?columns:2;offers.forEach((offer,i)=>{const target=cards[(i+1)*step-1];if(target)target.after(offer)});if(cards.length===1)cards[0].after(offers[0])};arrange();addEventListener('resize',arrange);recipes.querySelector('.recipe-filters')?.addEventListener('click',()=>requestAnimationFrame(arrange))}
+  if(recipe){recipe.querySelector('.recipe-ingredients')?.append(single(9));const related=recipe.querySelector('.recipe-related');const wrap=single(2);wrap.classList.add('container');related?.before(wrap)}
+ }
+ else if(!listing&&!document.querySelector('.photographic-hero,.product-detail')){const sections=[...main.querySelectorAll(':scope>section,:scope>div>section')];const target=sections[1]||sections[0];if(target){const wrap=document.createElement('section');wrap.className='container pantry-pair display-ad-break';wrap.innerHTML=placement(9)+placement(2);target.after(wrap)}}
 }
 function recommendations(products,current){
  if(!current||document.querySelector('.buy-together'))return;

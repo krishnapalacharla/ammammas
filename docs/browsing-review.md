@@ -18,3 +18,9 @@ Category pages show products before offers. The thirteen category links are repl
 Feature ads reduced from 270 px to 160 px on desktop (about 178 px on mobile). Rail ads also reduced. Captions wrap naturally without forced line breaks. A short product bob and pulsing label dot draw attention periodically, pause on hover/focus, and respect reduced-motion preferences. Landing typography is smaller and vertically centred; tablet banners use the original photograph ratio with the ad rail below.
 
 Checked category/product order, category options, ad size, motion and overflow at 1440, 1024, 820, 390 and 320 px. Selling prices remain unchanged. Fixed currency-entity parsing in the generator for proposed reference-price typography.
+
+## Contact and recipe reading flow
+
+Removed the duplicate automatic footer ads on contact, recipe index and recipe detail pages. Contact has one compact offer beside its details and one after the form. Recipe-index ads occupy complete rows between recipe groups, adapt to the column count on resize, and reflow when filters hide cards. Recipe details have an ingredients-side offer and one before related recipes. These pages show two offers rather than four grouped at the end. Contact hero, form, closing copy and offer spacing use consistent gaps; ad interiors share caption, price, image and control insets.
+
+Verified desktop and 390/320 px layouts, two separated placements, recipe filtering, no horizontal overflow and no runtime errors.
